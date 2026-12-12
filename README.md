@@ -280,7 +280,7 @@ Before creating a new issue, search the [Issues Tab](https://github.com/tkmfoss/
 3. Fill out all template sections: the exact command you ran, the VCD file (attach it if possible), steps to reproduce, expected vs observed behavior, relevant files, and your proposed approach.
 
 #### Step C: Mentor Review & Difficulty Assignment
-- A project mentor (`@hrudulmmn` / `@mhdfayiiz`) will review your proposal to verify that it is constructive, non-trivial, and fits the tool.
+- A project mentor (`@hrudulmmn` / `@mhdfayiiz` / `@ganes4real`) will review your proposal to verify that it is constructive, non-trivial, and fits the tool.
 - If approved, the mentor will tag your issue with:
   - `soc-s1` label (mandatory for automated leaderboard tracking).
   - The appropriate difficulty tier: `level:easy` (10 pts), `level:medium` (25 pts), or `level:hard` (50 pts).
